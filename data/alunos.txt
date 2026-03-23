@@ -1,0 +1,3 @@
+3.00, 5.00, Média: 4.00, Status: Reprovado
+5.00, 8.00, 1.00, Média: 4.67, Status: Reprovado
+3.00, 7.00, Média: 5.00, Status: Em recuperação
