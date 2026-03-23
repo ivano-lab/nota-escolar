@@ -1,0 +1,8 @@
+bin/
+data/
+a.out
+*.exe
+programa
+array.c
+teste
+.o
